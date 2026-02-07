@@ -1,0 +1,26 @@
+{
+  "redaction.attack.player": "%1 attacked %2",
+  "redaction.chase.player": "%1 chased %2",
+  "redaction.ambush.player": "%1 tried to ambush %2",
+  "redaction.shoot.player": "%1 shot at %2",
+  "redaction.duel.player": "%1 fought %2",
+  "redaction.finish.player": "%1 finished a fight with %2",
+  "redaction.escape.fight": "%1 escaped from %2",
+  "redaction.corner.player": "%1 cornered %2",
+
+  "redaction.raid.base": "%1 raided %2's base",
+  "redaction.raid.storage": "%1 broke into %2's storage",
+  "redaction.raid.loot": "%1 looted %2's base",
+  "redaction.steal.item": "%1 stole a %item from %2",
+  "redaction.burn.base": "%1 set part of %2's base on fire",
+
+  "redaction.trap.place": "%1 set up a trap",
+  "redaction.trap.redstone": "%1 wired up a trap",
+  "redaction.trap.tnt": "%1 prepared something explosive",
+  "redaction.trap.pit": "%1 dug a suspicious hole",
+  "redaction.trap.door": "%1 modified a very unsafe doorway",
+  "redaction.trap.chest": "%1 rigged a chest",
+  "redaction.trap.area": "%1 made an area unsafe",
+  "redaction.lure.player": "%1 tried to lure %2 somewhere dangerous",
+  "redaction.stalk.player": "%1 was stalking %2"
+}
